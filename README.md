@@ -1,2 +1,1 @@
-# hello-world
-my first git project Repo
+# My First GitHub Project! I am learning how to use version control.
